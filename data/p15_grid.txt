@@ -1,0 +1,7 @@
+# Liber Primus page 15 (image 32.jpg), the number grid, as transcribed.
+# Source: refs/LiberPrayground/pages/p15-22.txt, first four numeric rows.
+# 3299 is printed in red on the page; every other numeral is black.
+3258  3222  3152  3038
+3278  3299  3298  2838
+3288  3294  3296  2472
+4516  1206   708  1820
