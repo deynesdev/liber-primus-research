@@ -33,14 +33,14 @@ is the one that matters, and nothing below changes it.
 █████████████████████████████████░░░░░░░   5 of 6 resolved
 ```
 ```
-of which discovered here: 2 of 5, both negative results — the rest is prior work
+of which discovered here: 1 of 5 — a weak null. The rest is prior work.
 ```
 
 | Subsystem | Status | Who | Detail |
 |---|---|---|---|
 | Page 15 number grid | 🟢 **Solved** | **mortlach, 2016** | [the construction](docs/01-page15-grid.md) · [our error](docs/00-correction.md) |
 | Grid as a cipher key | 🔴 **Rejected** | prior work; reconfirmed here | [60 configurations, all null](docs/06-grid-as-key.md) |
-| Unsolved-page steganography | ⚫ **Closed** | **us** | [the audit](docs/04-steganography.md) |
+| Unsolved-page steganography | ⚫ **Closed** | prior work, 2014 | [the audit](docs/04-steganography.md) |
 | Pages 49–51 representation | 🟡 **Decoded** | prior work | [base-60 encoding](docs/05-pages-49-51.md) |
 | Components recurring elsewhere | ⚫ **No connection found** | **us** | [four tests, four nulls](docs/09-cross-page.md) |
 | Unsolved runic plaintext | 🔵 **Open** | — | [next steps](docs/08-next-steps.md) |
@@ -52,15 +52,14 @@ of which discovered here: 2 of 5, both negative results — the rest is prior wo
 Less than this README first claimed. Stated with deliberate caution, because
 the same confidence was misplaced once already.
 
-**Steganography on the unsolved pages is closed.** Every genuine outguess
-payload sits on a page solved in 2014. The nineteen same-length blobs that look
-like payloads are the extraction tool's own noise. No prior art found in the
-archives held here — which is not the same as none existing.
-→ [docs/04](docs/04-steganography.md)
-
 **The construction's components do not recur** in the only other numerals in the
 book. Four registered tests, four nulls — and a null with little power, which
 the document says so itself. → [docs/09](docs/09-cross-page.md)
+
+**Also a reconfirmation:** the 58,152-byte outguess blobs are tool noise — the
+2014 solvers reached that during the original solve, in a file titled
+*"outguss noise"*. We quantified it on the Liber Primus page set; the conclusion
+was theirs. → [docs/04](docs/04-steganography.md)
 
 **Independently reconfirmed, not discovered:** that the grid is not a magic
 square (the 2016 solver file had already computed the row sums), the base-60

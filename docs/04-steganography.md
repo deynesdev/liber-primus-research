@@ -1,5 +1,11 @@
 # 04 — Steganography audit
 
+> **Prior art.** The 2014 solvers reached the same conclusion on the same
+> 58,152-byte outputs during the original solve, in a file titled *"Final result
+> of XOR started last night; images and MP3 - outguss noise.txt"*. What follows
+> quantifies it for the Liber Primus page set. See
+> [00 — Correction](00-correction.md).
+
 **Status: closed for the unsolved pages.**
 
 Outguess was Cicada's own tool in 2012, so a prior extraction over all 75 page

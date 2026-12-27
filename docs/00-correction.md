@@ -52,11 +52,18 @@ The construction is correct and the verification script is sound — all sixteen
 cells do regenerate exactly. What is withdrawn is **authorship and novelty**,
 and the claim of a predictive test.
 
-Still believed to be ours, and stated with less confidence this time because
-the same confidence was misplaced once already: the steganography audit's
-identification of the 58,152-byte blobs as tool noise, and the cross-page nulls.
-For both, the only support is that no prior art was found in the archives held
-here — which, given this page, is a weak guarantee.
+### Fourth correction: the outguess finding is prior art too
+
+A full index of the corpus (5,245 files) found it immediately. The 2014 solvers
+hit the same 58,152-byte outguess outputs during the original solve, XORed them,
+measured their entropy, and filed the result under a name that states the
+conclusion: **"Final result of XOR started last night; images and MP3 - outguss
+noise.txt"**. This repository measured the same thing on the Liber Primus page
+set and quantified it. **A refinement of a 2014 conclusion, not a discovery.**
+
+**That leaves one result: the cross-page nulls** — and the only thing supporting
+their originality is that no prior art was found, which this page has
+established is a weak guarantee.
 
 **A third claim fell in the same sweep.** The 60-configuration rejection of the
 grid as a cipher key is also a reconfirmation:
