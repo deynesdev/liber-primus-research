@@ -33,13 +33,13 @@ is the one that matters, and nothing below changes it.
 █████████████████████████████████░░░░░░░   5 of 6 resolved
 ```
 ```
-of which discovered here: 3 of 5 — the rest is prior work
+of which discovered here: 2 of 5, both negative results — the rest is prior work
 ```
 
 | Subsystem | Status | Who | Detail |
 |---|---|---|---|
 | Page 15 number grid | 🟢 **Solved** | **mortlach, 2016** | [the construction](docs/01-page15-grid.md) · [our error](docs/00-correction.md) |
-| Grid as a cipher key | 🔴 **Rejected** | **us** | [60 configurations, all null](docs/06-grid-as-key.md) |
+| Grid as a cipher key | 🔴 **Rejected** | prior work; reconfirmed here | [60 configurations, all null](docs/06-grid-as-key.md) |
 | Unsolved-page steganography | ⚫ **Closed** | **us** | [the audit](docs/04-steganography.md) |
 | Pages 49–51 representation | 🟡 **Decoded** | prior work | [base-60 encoding](docs/05-pages-49-51.md) |
 | Components recurring elsewhere | ⚫ **No connection found** | **us** | [four tests, four nulls](docs/09-cross-page.md) |
@@ -58,17 +58,17 @@ like payloads are the extraction tool's own noise. No prior art found in the
 archives held here — which is not the same as none existing.
 → [docs/04](docs/04-steganography.md)
 
-**The grid is not a cipher key.** 60 pre-registered configurations and ten
-positional readings, all null. → [docs/06](docs/06-grid-as-key.md)
-
 **The construction's components do not recur** in the only other numerals in the
 book. Four registered tests, four nulls — and a null with little power, which
 the document says so itself. → [docs/09](docs/09-cross-page.md)
 
 **Independently reconfirmed, not discovered:** that the grid is not a magic
-square (row sums 12670, 12713, 12350, 8250 — the 2016 solver file had already
-computed them), and the base-60 reading of pages 49–51 (the 2014 release shipped
-its own decoded files).
+square (the 2016 solver file had already computed the row sums), the base-60
+reading of pages 49–51 (the 2014 release shipped its own decoded files), and the
+rejection of the grid as a cipher key — `jbo-tools/transformers.py` in this
+field's own archive already implements `Page15FuncPrimesTransformer`,
+`Page15FiboPrimesTransformer` and `SpiralSquareKeystreamTransformer`, and runs
+them over every unsolved section.
 
 ## What was already known
 

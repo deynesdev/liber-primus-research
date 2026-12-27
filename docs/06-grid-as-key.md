@@ -1,5 +1,11 @@
 # 06 — The grid as a cipher key: rejected
 
+> **Also prior work.** `jbo-tools/transformers.py` in this field's archive
+> already implements this as `Page15FuncPrimesTransformer`,
+> `Page15FiboPrimesTransformer` and `SpiralSquareKeystreamTransformer`, run over
+> every unsolved section. What follows is a narrower reconfirmation.
+> See [00 — Correction](00-correction.md).
+
 **Status: rejected.** The construction is real; it is not a cipher key.
 
 The hypothesis was reasonable and was registered before testing: the grid is

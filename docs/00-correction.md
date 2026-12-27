@@ -54,9 +54,18 @@ and the claim of a predictive test.
 
 Still believed to be ours, and stated with less confidence this time because
 the same confidence was misplaced once already: the steganography audit's
-identification of the 58,152-byte blobs as tool noise (no prior art found in
-the archives held here, which is not the same as none existing), the
-60-configuration rejection of the grid as a key, and the cross-page nulls.
+identification of the 58,152-byte blobs as tool noise, and the cross-page nulls.
+For both, the only support is that no prior art was found in the archives held
+here — which, given this page, is a weak guarantee.
+
+**A third claim fell in the same sweep.** The 60-configuration rejection of the
+grid as a cipher key is also a reconfirmation:
+`refs/cicada3301/tools/solvers/jbo-tools/transformers.py` already implements
+`Page15FuncPrimesTransformer` (*"abs(3301 - p) … derived from Page 15's square
+matrix, which works on primes indexed by the Fibonacci sequence"*),
+`Page15FiboPrimesTransformer` and `SpiralSquareKeystreamTransformer`, and
+`experiments.py::page15_function_keystream` runs them across every unsolved
+section with more variants than mine.
 **Pages 49–51 are not ours** — the 2014 release shipped its own `.dec` files,
 so the representation was already known; this repository only re-derived the
 encoding rule and checked it.
@@ -64,6 +73,8 @@ encoding rule and checked it.
 ## The lesson, kept on the record
 
 Search every archive on disk before claiming novelty, and do not publish a
-novelty claim built on one source. A verified construction and an original
+novelty claim built on one source. Three separate claims here were overturned by
+reading files that were already on the same disk — including working code that
+implements the exact thing being claimed. A verified construction and an original
 construction are different things, and only the first was ever established
 here.
