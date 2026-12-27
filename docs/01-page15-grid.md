@@ -3,6 +3,11 @@
 > **Not our discovery.** This construction was published in 2016; see
 > [00 — Correction](00-correction.md). This page documents it, with our
 > verification script. It does not claim it.
+>
+> **A third prior-art source has since turned up**, `NUMBER SQUARE.docx` in the
+> 2016 archive, and it states the rule more simply than we did: prime order is
+> 0-based and the orders are the **distinct Fibonacci numbers**. See
+> [03 — Indexing](03-indexing.md).
 
 Page 15 of the unsolved Liber Primus (image `32.jpg`) carries, under a red runic
 heading, sixteen four-digit numbers in a 4×4 block. **3299 is printed in red**;

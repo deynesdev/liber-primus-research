@@ -3,6 +3,23 @@
 The formula is worthless if a reader can land on an off-by-one variant. This
 page fixes every convention explicitly and proves the choice is forced.
 
+## The simple statement
+
+> **Prime order is 0-based (P0 = 2), and the orders are the distinct Fibonacci
+> numbers: 0, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987.**
+> `cell = |3301 − P(order)|`, placed along the spiral.
+
+That is the whole construction, and it is how the 2016 archive states it
+(`NUMBER SQUARE.docx`). The two-seed recurrence documented below is an
+**equivalent but needlessly complicated** form: its awkward "two seeds" are an
+artefact of the standard Fibonacci sequence containing **1 twice**. Take the
+duplicate once and the recurrence disappears.
+
+An earlier version of this page presented the two-seed form as the rule, and an
+independent replication flagged it as "incomplete as stated". Both readings were
+chasing the duplicated 1. `src/verify_p15_grid.py` now computes both and asserts
+they agree.
+
 ## Definitions
 
 **Prime numbering.** `p(1) = 2`, `p(2) = 3`, `p(3) = 5`, … — **1-based**, so
@@ -11,7 +28,8 @@ index below down by one; the sweep below shows the two are equivalent and that
 nothing else is.)
 
 **Fibonacci.** `F(1) = 1`, `F(2) = 1`, `F(3) = 2`, `F(4) = 3`, `F(5) = 5`, … —
-the standard sequence with **two leading ones**.
+the standard sequence with **two leading ones**. (The duplicate is exactly what
+makes the recurrence below need two seeds; see the simple statement above.)
 
 **The recurrence index** — call it `k` — runs 1…16 and selects which prime.
 

@@ -56,6 +56,23 @@ def transcription_grid():
         if len(rows) == 4: break
     return rows
 
+def fib_form():
+    """The simpler equivalent statement, from NUMBER SQUARE.docx (prior art):
+
+    prime order is 0-based (P0 = 2), and the orders are the DISTINCT Fibonacci
+    numbers 0, 1, 2, 3, 5, 8, ... (the standard sequence with its duplicated 1
+    taken once). The two-seed recurrence used above is an artefact of that
+    duplicate, not a feature of the construction.
+    """
+    fib, seen = [], set()
+    a, b = 0, 1
+    while len(fib) < 16:
+        if a not in seen: fib.append(a); seen.add(a)
+        a, b = b, a + b
+    P = sieve(20000)                      # P[0] = 2, i.e. prime order 0-based
+    return fib, [abs(3301 - P[f]) for f in fib]
+
+
 if __name__ == '__main__':
     grid, ix, pr = build()
     src = transcription_grid()
@@ -70,4 +87,13 @@ if __name__ == '__main__':
     print()
     print(f'hard-coded reference matches transcription: {src == PUBLISHED}')
     print(f'ALL 16 CELLS REGENERATED EXACTLY: {ok and src == PUBLISHED}')
+
+    fib, cells = fib_form()
+    print('\n== simpler equivalent form (prior art: NUMBER SQUARE.docx) ==')
+    print('prime orders, 0-based, = the DISTINCT Fibonacci numbers:')
+    print(' ', fib)
+    print('cells:', cells)
+    print('agrees with the two-seed form:',
+          cells == [abs(3301 - sieve(20000)[i - 1]) for i in indices(16)])
+
     sys.exit(0 if ok else 1)
