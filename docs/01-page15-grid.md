@@ -1,5 +1,9 @@
 # 01 — The page-15 number grid
 
+> **Not our discovery.** This construction was published in 2016; see
+> [00 — Correction](00-correction.md). This page documents it, with our
+> verification script. It does not claim it.
+
 Page 15 of the unsolved Liber Primus (image `32.jpg`) carries, under a red runic
 heading, sixteen four-digit numbers in a 4×4 block. **3299 is printed in red**;
 every other numeral is black. It is the only structured array of arabic numerals
@@ -58,11 +62,11 @@ index(16) = 611 + 377 = 988.
 | p(611) = 4507 | \|3301 − 4507\| = **1206** | **1206** |
 | p(988) = 7817 | \|3301 − 7817\| = **4516** | **4516** |
 
-Both magnitudes exact. The absolute value is forced wherever the prime passes
-3301, which is *why* those two cells failed step 1 and *why* they are last in
-the spiral — but see [02 — Replication](02-replication.md), because the sign
-convention itself was fixed after seeing them, and that caveat belongs on the
-record.
+Both magnitudes exact — but **this was not a prediction**. All sixteen values
+were read off the page before any of this began; these two were set aside
+because they failed step 1, and their magnitudes were known while the sign
+convention was being chosen. The 2016 solver file had already written *"make
+4516 and 1206 negative"*. See [00 — Correction](00-correction.md).
 
 ## Verification
 
@@ -101,8 +105,15 @@ It does not decrypt page 15, or any page. See
 
 ## Status against the prior record
 
-The RiskAverse ledger — 1.24 billion decoder tests — mentions this grid exactly
-once, to exclude it from the lane that noticed it: *"the 3299 in red on LP2-15's
-number grid is a numeral, not runes"* (`results/red_runs.md`). No analysis of
-the values appears anywhere in that record. We believe this solution is new, and
-would be glad to be shown otherwise.
+**Published in 2016 — this is not a new result.**
+
+- mortlach, "The Fibonacci-Prime-Spiral & Zeckendorf's Theorem", 27 September
+  2016: *"a way to exactly reproduce the number square on Page 15"*, with the
+  primes to 7817 and the note that 7817 is the 988th prime.
+- `runeslatin.pdf`, 2016: the grid, the row and column sums, *"make 4516 and
+  1206 negative"*, *"subtract from 3301"*, the prime list, and *"order of the
+  numbers if 2 is 0"*.
+
+The RiskAverse ledger mentions the grid only to set it aside (*"a numeral, not
+runes"*), and searching that ledger alone is how this repository came to claim
+novelty it did not have. Both sources above were on disk here the entire time.

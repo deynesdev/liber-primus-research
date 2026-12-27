@@ -4,12 +4,10 @@ Short, because the honest list is short.
 
 ## Running now
 
-**Independent replication of the page-15 construction.** Reimplemented from the
-written rule without importing our script, re-read from the page image, and
-audited for selection bias — in particular whether the two held-out cells were
-genuinely excluded during discovery. Our own answer to that is in
-[02 — Replication](02-replication.md) and includes a post-hoc caveat on the sign
-convention; the replication exists to check it rather than take our word.
+**Independent replication — REPORTED, and it overturned two of our claims.**
+All sixteen cells match the page image, and the construction is sound. But it
+was **published in 2016**, and the two cells were never held out. See
+[00 — Correction](00-correction.md). This is what an independent check is for.
 
 **Contextual interpretation.** Why 3301, prime indexing, absolute differences
 and Fibonacci stepping occur together, and whether surrounding pages or the

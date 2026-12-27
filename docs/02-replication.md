@@ -1,30 +1,31 @@
-# 02 — Replication and discovery history
+# 02 — Discovery history
 
-A rule fitted to fourteen cells and confirmed on two is only compelling if the
-rule was not *chosen* after trying many alternatives. This page records the
-whole search path, the formulas that were rejected, and one convention that was
-genuinely post hoc.
+> **Two corrections govern this page.** The construction is **not ours** — it was
+> published in 2016 ([00 — Correction](00-correction.md)). And there was **no
+> held-out test**: an earlier version of this page described one, and was wrong.
 
-## The honest headline
+This page is kept because the record of how the error was made is worth more
+than the version that made it.
 
-**The search was short and the conventions were nearly all fixed in advance —
-with one exception, stated plainly:**
+## There was no holdout
 
-> The rule derived from the fourteen prime cells was `3301 − p(index(k))`.
-> That predicts **−1206** and **−4516** for the two held-out cells.
-> The grid holds **1206** and **4516**.
-> **The absolute value was added after seeing this.**
+All sixteen values were read off the page image at the start. Cells 15 and 16
+were set aside because `3301 − v` was not prime for them, and their magnitudes
+were in front of us while the sign convention was being chosen. **Seen, then set
+aside, is not held out**, and calling the result a prediction was wrong.
 
-So the accurate claim is: *the rule predicted both held-out magnitudes exactly,
-with the prime selection and index recurrence entirely fixed beforehand; the
-sign convention is post hoc.*
+An earlier version of this page disclosed the post-hoc sign amendment but still
+framed the outcome as "predicted both held-out magnitudes exactly". That framing
+is withdrawn. The correct statement is: *the rule reproduces all sixteen cells;
+fourteen were used to derive it; the remaining two were visible throughout and
+the sign convention was fitted to them.*
 
-The weaker claim is still very strong — two independent four-digit magnitudes
-hit exactly, and the amendment is a single bit of freedom, not a free parameter
-— but "the rule predicted both held-out cells" overstates it, and we do not
-make that claim.
+The construction also fixes from the **first six cells** once both starting
+values are supplied, so fourteen was never the minimum the derivation required.
 
 ## Search path, in order
+
+Recorded as what we did, not as a claim to having found anything first.
 
 | # | what was tried | outcome |
 |---|---|---|
@@ -34,7 +35,7 @@ make that claim.
 | 4 | Prime indices of those 14 | → 1, 2, 3, 4, 6, 9, 14, 22, 35, 56, 90, 145, 234, 378 |
 | 5 | First differences of the indices | **observed** to be Fibonacci; not searched for |
 | 6 | Plotting cells by sequence rank | **observed** to be a spiral; not searched for |
-| 7 | Extending the rule to ranks 15 and 16 | magnitudes exact; sign amended |
+| 7 | Extending the rule to ranks 15 and 16 | magnitudes exact; sign amended to fit, with both targets already visible |
 
 Steps 5 and 6 are the ones that matter for this question, and in both the
 pattern was read off the output rather than hunted for. No alternative
@@ -68,13 +69,15 @@ Tried afterwards, and null:
 | the 16 values, indices or primes as positions in the rune stream | 10 readings, all gibberish — [06](06-grid-as-key.md) |
 | the sequence as a cipher key | 60 registered configurations, all null — [06](06-grid-as-key.md) |
 
-## How to reject this result
+## How this result was rejected
 
-Three ways, and we would want to hear about any of them:
+The first of the three routes listed here is the one that actually fired, within
+hours of publication:
 
-1. **Prior art.** If the construction is already documented anywhere, the
-   novelty claim fails. The ledger search found nothing, but one repository is
-   not the field.
+1. **Prior art. — THIS HAPPENED.** The construction was published in 2016 by two
+   independent sources, both sitting in this project's own `refs/` directory and
+   never searched. The novelty claim was built on grepping a single archive. See
+   [00 — Correction](00-correction.md).
 2. **Transcription error.** The whole thing rests on sixteen four-digit numbers
    read from a JPEG. `data/p15_grid.txt` records them; the source is
    `LiberPrayground/pages/p15-22.txt`. If any digit is wrong, re-run
@@ -92,3 +95,5 @@ Three ways, and we would want to hear about any of them:
 - Implement the rule from [03 — Indexing](03-indexing.md) without looking at our
   code, and check it reproduces all sixteen cells.
 - Confirm the sign caveat above is reflected in whatever is published.
+- Search **every** archive on disk before any novelty claim. This is the step
+  that was skipped.

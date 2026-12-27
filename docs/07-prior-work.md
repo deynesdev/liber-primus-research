@@ -26,6 +26,20 @@ Cicada published the page-56 decoder themselves in the 2014 release
   transcription, the page images, and the 2014 release artifacts.
 - The scream314 and cijhho archives, mirrored within the above.
 
+## The page-15 grid construction
+
+**mortlach**, "The Fibonacci-Prime-Spiral & Zeckendorf's Theorem", Calypne
+forum, 27 September 2016 — *"a way to exactly reproduce the number square on
+Page 15"*, with the primes to 7817, the Fibonacci sequence to 987, and the note
+that 7817 is the 988th prime.
+
+**`runeslatin.pdf`**, a 2016 solver working file — the grid, its row and column
+sums, *"make 4516 and 1206 negative"*, *"subtract from 3301"*, the prime list,
+and *"order of the numbers if 2 is 0"*.
+
+This repository initially claimed that construction as new. It was not. See
+[00 — Correction](00-correction.md).
+
 ## The pre-registered ledger
 
 [RiskAverse Technology](https://www.riskaversetechnology.company/work/liber-primus)
@@ -46,7 +60,8 @@ does not re-run lanes they closed.
 
 ## What is ours
 
-Only what [the README](../README.md) marks as ours: the page-15 grid
-construction, the correction to its magic-square reading, the steganography
-audit, and the base-60 reading of pages 49–51. Everything else here is
-inherited.
+Only three things, and stated cautiously: the steganography audit's
+identification of the 58,152-byte blobs as tool noise, the 60-configuration
+rejection of the grid as a cipher key, and the cross-page nulls. Everything else
+in this repository is inherited — including the grid construction, the
+magic-square sums, and the pages 49–51 representation.
