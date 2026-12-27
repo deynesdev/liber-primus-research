@@ -21,7 +21,7 @@ is the one that matters, and nothing below changes it.
 ### Subsystems
 
 ```
-████████████████████████████░░░░░░░░░░░░   4 of 5 resolved
+█████████████████████████████████░░░░░░░   5 of 6 resolved
 ```
 
 | Subsystem | Status | Who | Detail |
@@ -30,6 +30,7 @@ is the one that matters, and nothing below changes it.
 | Grid as a cipher key | 🔴 **Rejected** | **us** | [60 configurations, all null](docs/06-grid-as-key.md) |
 | Unsolved-page steganography | ⚫ **Closed** | **us** | [the audit](docs/04-steganography.md) |
 | Pages 49–51 representation | 🟡 **Decoded** | prior + **us** | [base-60 encoding](docs/05-pages-49-51.md) |
+| Components recurring elsewhere | ⚫ **No connection found** | **us** | [four tests, four nulls](docs/09-cross-page.md) |
 | Unsolved runic plaintext | 🔵 **Open** | — | [next steps](docs/08-next-steps.md) |
 
 ---
@@ -90,5 +91,6 @@ python3 src/verify_indexing.py      # proves the indexing convention is unique
 | [06 — Grid as a key](docs/06-grid-as-key.md) | the rejected hypothesis |
 | [07 — Prior work](docs/07-prior-work.md) | what we inherited, and from whom |
 | [08 — Next steps](docs/08-next-steps.md) | what is actually worth doing |
+| [09 — Cross-page implications](docs/09-cross-page.md) | do the components recur? four tests, four nulls |
 
 <sub>Statuses change only when a script in this repository changes with them.</sub>
