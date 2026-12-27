@@ -5,6 +5,14 @@
   <sub>Every claim here is reproducible from a script in this repository, or it is marked as inference.</sub>
 </p>
 
+> ### 🔒 Campaign frozen, 2026-12-27
+> **No unsolved page was deciphered — the original objective is unmet.** What
+> this repository holds is a verified construction that belongs to the 2016
+> community record, four corrected false-novelty claims, and a reproducible
+> research standard. Claims now carry one of four statuses, and
+> **"no prior art found" is not evidence of novelty**:
+> **[10 — Novelty protocol and coverage boundary](docs/10-novelty-protocol.md)**.
+
 > ### ⚠️ Correction, 2026-12-27
 > An earlier version of this README claimed the page-15 grid construction as a
 > new result. **It is not ours — it was published in 2016** by mortlach
@@ -109,5 +117,17 @@ python3 src/verify_indexing.py      # proves the indexing convention is unique
 | [07 — Prior work](docs/07-prior-work.md) | what we inherited, and from whom |
 | [08 — Next steps](docs/08-next-steps.md) | what is actually worth doing |
 | [09 — Cross-page implications](docs/09-cross-page.md) | do the components recur? four tests, four nulls |
+| [10 — **Novelty protocol**](docs/10-novelty-protocol.md) | **four statuses, the coverage boundary, corpus provenance** |
+
+## Coverage statement
+
+Novelty assessment is limited to the indexed corpus and search methods
+documented in the corpus inventory. Scanned documents without OCR, unindexed
+image content, inaccessible archives and unprocessed binary artifacts remain
+outside the coverage boundary. Absence of a search result must not be
+interpreted as evidence that an idea has never been investigated.
+
+**Corpus:** `feb15fbcf1ff5b9293e8a7e25f9dcd29a8be9b7cc86a43456a1a185cf115b29f`
+— 5,245 files, 3,101 extracted, 2026-12-27.
 
 <sub>Statuses change only when a script in this repository changes with them.</sub>
