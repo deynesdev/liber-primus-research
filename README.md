@@ -131,3 +131,19 @@ interpreted as evidence that an idea has never been investigated.
 — 5,245 files, 3,101 extracted, 2026-12-27.
 
 <sub>Statuses change only when a script in this repository changes with them.</sub>
+
+## Status: dormant
+
+The investigation is **frozen, not abandoned**. 0 of 56 pages deciphered.
+
+- [Dormant research protocol](docs/dormant_research_protocol.md) — the baseline, reopening triggers, monitoring
+- [Hypothesis register](docs/hypothesis_register.md) — refuted, withdrawn, closed and unverified, kept separate
+- [Evidence dependency map](docs/evidence_dependency_map.md) — what each closed approach would need to reopen
+
+**The transcription is verified.** 9,425 of 9,485 glyphs on count-aligned lines
+were independently re-read from the page scans against the transcription, with
+**0 transcription errors** (`src/verify_glyphs.py`). That removes "the
+transcription is wrong" as an explanation for why these pages resist decoding.
+
+Reopening requires satisfying a stated evidence requirement. Difficulty is not a
+reason to stop, and frustration is not a reason to reopen.
